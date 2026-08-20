@@ -358,9 +358,4 @@ repository {
   tier: TIER_OT1
   product_vuln_scope: SCOPE_OSS_VRP
 }
-repository {
-  url: "https://gerrit.googlesource.com/gerrit"
-  tier: TIER_OT1
-  product_vuln_scope: SCOPE_OSS_VRP
-}
 

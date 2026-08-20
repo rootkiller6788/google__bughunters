@@ -543,10 +543,6 @@ product {
   tier: IT3
 }
 product {
-  name: "Cloud Service Health"
-  tier: IT3
-}
-product {
   name: "Cloud Talent Solution"
   tier: IT3
   hostnames: "jobs.googleapis.com"

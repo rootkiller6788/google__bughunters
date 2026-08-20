@@ -36,7 +36,6 @@ For more information on tiers and reward amounts, please see
 | https://github.com/tink-crypto/tink-java                                | OT0  |
 | https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/src/starnix/ | OT1  |
 | https://gerrit.googlesource.com/gerrit                                  | OT1  |
-| https://gerrit.googlesource.com/gerrit                                  | OT1  |
 | https://github.com/ChromeDevTools/chrome-devtools-mcp                   | OT1  |
 | https://github.com/Polymer/polymer                                      | OT1  |
 | https://github.com/bazelbuild/remote-apis-sdks                          | OT1  |
